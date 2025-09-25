@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thought Pro – Mental Fitness Companion</title>
+  <meta name="description" content="Thought Pro helps you self‑monitor stress, productivity, and 10+ vital parameters, delivering personalized interventions and guidance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#home" class="brand" aria-label="Thought Pro home">
+        <span class="logo">TP</span>
+        <span class="brand-text">Thought Pro</span>
+      </a>
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <button class="btn ghost" id="motion-toggle" aria-pressed="false" aria-label="Toggle reduced motion">Reduce motion</button>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#interventions">Interventions</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn primary" href="#signup" data-open-signup>Get Started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-text">
+        <h1><span class="accent">Thought Pro</span> — your mental fitness companion</h1>
+        <p class="subtitle">Self‑monitor stress, productivity and 10+ vital parameters. Get personalized help with tiered interventions from everyday tips to pro guidance.</p>
+        <ul class="checklist" role="list">
+          <li>✔️ Self‑monitor stress, productivity and 10 other vital parameters</li>
+          <li>✔️ Get personalized help in the form of interventions</li>
+          <li>✔️ Primary interventions – useful suggestions to tackle everyday issues</li>
+          <li>✔️ Secondary interventions – pro suggestions curated by mental health professionals</li>
+          <li>✔️ Tertiary interventions – advanced suggestions and video‑based guidance, one‑on‑one calls with mentors</li>
+        </ul>
+        <div class="cta-group" id="cta">
+          <a class="btn primary" href="#interventions">Explore Interventions</a>
+          <a class="btn ghost" href="#features">See Features</a>
+        </div>
+        <div class="badges">
+          <span class="badge">Private by design</span>
+          <span class="badge">Evidence‑informed</span>
+          <span class="badge">24×7 companion</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="glass card stats-card">
+          <h3>Today</h3>
+          <div class="stats">
+            <div>
+              <span class="label">Stress</span>
+              <span class="value">↓ 12%</span>
+            </div>
+            <div>
+              <span class="label">Focus</span>
+              <span class="value">↑ 18%</span>
+            </div>
+            <div>
+              <span class="label">Sleep</span>
+              <span class="value">7h 45m</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass card pulse-card">
+          <div class="pulse-circle"></div>
+          <div class="pulse-circle delay"></div>
+          <p>Breathing session recommended</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <header class="section-header">
+        <h2>Why Thought Pro</h2>
+        <p>Beautiful insights, grounded in wellbeing science and crafted for your everyday rhythm.</p>
+      </header>
+      <div class="feature-grid">
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 9a4 4 0 0 1 8 0c2.2 0 4 1.8 4 4a4 4 0 0 1-4 4h-1a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2H8a4 4 0 1 1 0-8z"/>
+            </svg>
+          </div>
+          <h3>Mind metrics</h3>
+          <p>Track stress, mood, productivity, sleep quality and more—clear trends in a single view.</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M7 12h10M12 7v10"/>
+            </svg>
+          </div>
+          <h3>Personalized goals</h3>
+          <p>Adaptive goals that meet you where you are, not where a generic plan thinks you should be.</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12s3-4 9-4 9 4 9 4-3 4-9 4-9-4-9-4Z"/>
+              <path d="M9 12a3 3 0 0 0 6 0"/>
+            </svg>
+          </div>
+          <h3>Micro‑interventions</h3>
+          <p>Timely nudges: guided breathwork, focus sprints, journaling prompts, and mindful breaks.</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"/>
+              <path d="M7 11V7a5 5 0 1 1 10 0v4"/>
+            </svg>
+          </div>
+          <h3>Privacy first</h3>
+          <p>Your data stays yours. Local insights, transparent controls, and secure sync options.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interventions" class="interventions container">
+      <header class="section-header">
+        <h2>Interventions, tailored to you</h2>
+        <p>Primary, Secondary, and Tertiary—designed to match your need and context.</p>
+      </header>
+
+      <div class="slider" role="region" aria-roledescription="carousel" aria-label="Interventions slider">
+        <button class="slider-btn prev" aria-label="Previous">‹</button>
+        <div class="slider-track" role="group" aria-live="polite">
+          <article class="slide card glass">
+            <h3>Primary</h3>
+            <p>Everyday suggestions to tackle common stressors: posture checks, hydration, 2‑minute resets.</p>
+            <ul>
+              <li>Quick breathing pattern (4‑7‑8)</li>
+              <li>2‑minute declutter sprint</li>
+              <li>Sunlight & stretch reminder</li>
+            </ul>
+            <a href="#signup" class="btn tiny" data-open-signup>Try now</a>
+          </article>
+
+          <article class="slide card glass">
+            <h3>Secondary</h3>
+            <p>Curated by mental health professionals: routines, CBT‑based prompts, and skill‑building.</p>
+            <ul>
+              <li>Guided reframing exercise</li>
+              <li>Sleep hygiene checklist</li>
+              <li>Focus ritual builder</li>
+            </ul>
+            <a href="#signup" class="btn tiny" data-open-signup>Start a routine</a>
+          </article>
+
+          <article class="slide card glass">
+            <h3>Tertiary</h3>
+            <p>Advanced guidance with video walkthroughs and optional one‑on‑one mentor sessions.</p>
+            <ul>
+              <li>Deep‑dive stress blueprint</li>
+              <li>Professional mentorship</li>
+              <li>Weekly progress review</li>
+            </ul>
+            <a href="#signup" class="btn tiny" data-open-signup>Book a session</a>
+          </article>
+
+          <article class="slide card glass">
+            <h3>Focus toolkit</h3>
+            <p>Pomodoro sprints, ambient soundscapes, and distraction shields keep you in flow.</p>
+            <ul>
+              <li>25/5 sprint cycles</li>
+              <li>Noise scenes: rain, ocean, cafe</li>
+              <li>One‑tap “Do Not Disturb”</li>
+            </ul>
+            <a href="#signup" class="btn tiny" data-open-signup>Enter flow</a>
+          </article>
+        </div>
+        <button class="slider-btn next" aria-label="Next">›</button>
+      </div>
+    </section>
+
+    <section id="how" class="how-it-works container">
+      <header class="section-header">
+        <h2>How it works</h2>
+      </header>
+      <ol class="steps">
+        <li class="step glass reveal"><span>1</span> Check in daily with a quick pulse—mood, stress, sleep.</li>
+        <li class="step glass reveal"><span>2</span> Get insights and nudges aligned with your goals.</li>
+        <li class="step glass reveal"><span>3</span> Level up with secondary and tertiary guidance when you need it.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Signup Modal -->
+  <div id="signup" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="signup-title" aria-describedby="signup-desc">
+    <div class="modal glass" role="document">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h3 id="signup-title">Join Thought Pro</h3>
+      <p id="signup-desc" class="muted">Get early access, monthly wellbeing tips, and personalized intervention packs.</p>
+      <form id="signup-form" novalidate>
+        <div class="field">
+          <label for="su-name">Full name</label>
+          <input id="su-name" name="name" type="text" autocomplete="name" placeholder="Alex Johnson" required />
+          <div class="field-error" data-for="su-name"></div>
+        </div>
+        <div class="field">
+          <label for="su-email">Email</label>
+          <input id="su-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+          <div class="field-error" data-for="su-email"></div>
+        </div>
+        <div class="field">
+          <label for="su-goal">Primary goal (optional)</label>
+          <select id="su-goal" name="goal">
+            <option value="">Select a goal</option>
+            <option>Reduce stress</option>
+            <option>Improve sleep</option>
+            <option>Boost focus</option>
+            <option>Build habits</option>
+          </select>
+        </div>
+        <div class="privacy-note muted">By signing up you agree to receive occasional updates. We respect your privacy.</div>
+        <button class="btn primary" type="submit">Create my account</button>
+        <div class="form-success" hidden>
+          <strong>You're in!</strong> Check your inbox for a welcome note.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact container">
+    <header class="section-header">
+      <h2>Contact us</h2>
+      <p>Questions, feedback, partnerships—send us a note.</p>
+    </header>
+    <form id="contact-form" class="glass" novalidate>
+      <div class="grid">
+        <div class="field">
+          <label for="ct-name">Name</label>
+          <input id="ct-name" name="name" type="text" placeholder="Your name" required />
+          <div class="field-error" data-for="ct-name"></div>
+        </div>
+        <div class="field">
+          <label for="ct-email">Email</label>
+          <input id="ct-email" name="email" type="email" placeholder="you@example.com" required />
+          <div class="field-error" data-for="ct-email"></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="ct-msg">Message</label>
+        <textarea id="ct-msg" name="message" rows="5" placeholder="How can we help?" required></textarea>
+        <div class="field-error" data-for="ct-msg"></div>
+      </div>
+      <button class="btn primary" type="submit">Send message</button>
+      <div class="form-success" hidden>
+        Thanks! We'll get back to you within 1–2 business days.
+      </div>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-col">
+        <div class="brand"><span class="logo">TP</span><span class="brand-text">Thought Pro</span></div>
+        <p class="muted">Crafted for calm productivity. Not a medical device.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#interventions">Interventions</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="legal muted">© <span id="year"></span> Thought Pro. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="./assets/script.js"></script>
+</body>
+</html>
